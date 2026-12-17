@@ -6,15 +6,14 @@ Personal website and resume of João Paulo Schiavon (Data Science Engineer at Me
 
 ## Stack and layout
 
-- Astro 4 + Tailwind CSS, `output: 'server'` with the Netlify adapter (`astro.config.mjs`, `netlify.toml`). **The site deploys only on Vercel**, through the GitHub Actions workflows in `.github/workflows/`. The Netlify adapter and `netlify.toml` are leftovers: ask before changing deploy config.
+- Astro 4 + Tailwind CSS, built as **static output with no adapter**, deployed only on **Vercel** through the GitHub Actions workflows in `.github/workflows/` (see `docs/adr/0001-vercel-static-output.md`). Ask before changing deploy config.
 - `src/pages/index.astro`: landing page built from `src/components/` (`intro`, `about`, `skills`, `footer`; `projects` is commented out).
 - `src/pages/resume.md`: the resume, rendered with `src/layouts/Minimalist.astro`. `npm run build` also renders it to `public/resume.pdf` with Playwright (`scripts/generate-pdf.js`).
-- `src/App.vue`, `src/data/data.js`, `src/main.js` and the root `index.html` come from an older Vue version of the site and look unused by the Astro build. Confirm before deleting them.
 - Content is hardcoded in the components (hobbies in `about.astro`, skill icons in `skills.astro`), not in a data file.
 
 ## Commands
 
-npm, not bun, in this repo (`package-lock.json`).
+npm, not bun, in this repo (`package-lock.json`). With npm 12+, run `npx playwright install chromium` once after `npm install`: npm blocks Playwright's own browser download.
 
 - `npm run dev`: dev server at http://localhost:4321 (the resume is at `/resume`)
 - `npm run build`: runs `astro check` and `tsc`, generates the PDF, then builds
