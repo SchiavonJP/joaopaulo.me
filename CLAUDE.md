@@ -2,7 +2,7 @@
 
 Personal website and resume of João Paulo Schiavon (Data Science Engineer at Mercado Livre, M.Sc. researcher at UFSC). Live at https://joaopaulo.me.
 
-**Where we are:** read [docs/handoff.md](docs/handoff.md) first. It holds the current task (refreshing the resume, the site and the LinkedIn profile), the verified facts, the drafted texts and the open questions for the owner.
+**Where we are:** read [docs/handoff.md](docs/handoff.md) first (local only: it is gitignored because the repo is public). It holds the current task (refreshing the resume, the site and the LinkedIn profile), the verified facts, the drafted texts and the open questions for the owner.
 
 ## Stack and layout
 
@@ -13,7 +13,7 @@ Personal website and resume of João Paulo Schiavon (Data Science Engineer at Me
 
 ## Commands
 
-npm, not bun, in this repo (`package-lock.json`). With npm 12+, run `npx playwright install chromium` once after `npm install`: npm blocks Playwright's own browser download.
+npm, not bun, in this repo (`package-lock.json`). If `npm run build` fails at the PDF step with "Executable doesn't exist", run `npx playwright install chromium`.
 
 - `npm run dev`: dev server at http://localhost:4321 (the resume is at `/resume`)
 - `npm run build`: runs `astro check` and `tsc`, generates the PDF, then builds
@@ -30,7 +30,7 @@ This repo follows João's workflow from the `schiva-skills` plugin (source: `~/P
 | 3. Slice | `/to-tickets` | Same: larger work only |
 | 4. Build | `/implement` (`tdd` where there is logic to test) | On a branch, never on `main` |
 | 5. Review | `code-review` (Standards and Spec axes, fresh subagents; Standards uses `coding-standards`) | The agent that wrote the change never reviews it |
-| 6. Ship | `pr` | The PR gets a Vercel preview (`.github/workflows/preview.yaml`); merging to `main` deploys |
+| 6. Ship | `pr` | Every pushed branch gets a Vercel preview (`.github/workflows/preview.yaml`); merging to `main` deploys production |
 | 7. Learn | `/retro` | The owner picks which suggestions to apply |
 
 - **Small change** (for example, a copy edit in `resume.md`): steps 1, 4, 5 and 6 are enough.
@@ -52,7 +52,7 @@ This repo follows João's workflow from the `schiva-skills` plugin (source: `~/P
 - **Language:** the site and resume are in English. The owner may also want a pt-BR version; ask first.
 - **Keep the resume, the site and LinkedIn consistent:** same titles, dates and numbers in all three.
 - **Privacy:** the public contact is `hey@joaopaulo.me`. Don't add other personal data (phone, personal email, address).
-- **Commits:** only when the owner asks. No Claude attribution in commit messages. The repo pushes to `main` and deploys from there, so never push without asking.
+- **Commits:** only when the owner asks. No Claude attribution in commit messages. Every push deploys (a preview for a branch, production for `main`), so never push without asking.
 
 ## Agent skills
 
