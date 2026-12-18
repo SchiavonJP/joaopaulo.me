@@ -11,7 +11,7 @@ pdfLink: resume.pdf
 
 Florianópolis, BR | hey@joaopaulo.me | https://joaopaulo.me
 
-Data Science Engineer with ~7 years solving problems with data: classifying millions of judicial documents a day, predicting where warehouse stock records will diverge, and, in my M.Sc. research at UFSC, finding signs of fraud in public spending with ML and LLMs. I take a problem from raw, messy data to a model running in production, with the pipelines and monitoring around it.
+Data Science Engineer with ~7 years solving problems with data: classifying 1.5M+ judicial documents a day, predicting where warehouse stock records will diverge, and, in my M.Sc. research at UFSC, finding signs of fraud in public spending with ML and LLMs. I take a problem from raw, messy data to a model running in production, with the pipelines and monitoring around it.
 
 ## Work Experience
 
@@ -51,7 +51,7 @@ Data Science Engineer with ~7 years solving problems with data: classifying mill
 
 ### Nindoo - São Paulo/Brazil
 
-#### PYTHON DEVELOPER | Jun 2019 - Mar 2020
+#### SOFTWARE ENGINEER / PYTHON DEVELOPER | Jun 2019 - Mar 2020
 
 - Built web crawlers for government portals with Selenium and Scrapy, coordinated with RabbitMQ and Celery.
 
@@ -62,13 +62,13 @@ Data Science Engineer with ~7 years solving problems with data: classifying mill
 
 ## Research
 
-### UFSC, Graduate Program in Computer Science (PPGCC) - Florianópolis/Brazil
+### UFSC - Florianópolis/Brazil
 
-#### M.SC. RESEARCHER | 2024 - Present
+#### M.SC. RESEARCHER, COMPUTER SCIENCE (PPGCC) | 2024 - Present
 
-Fraud detection in public spending with ML and LLMs, with CEOS/UFSC and the Santa Catarina State Prosecution Office (MPSC). Advisors: Prof. Dr. Márcio Castro and Prof. Dr. Jônata Tyska.
+Fraud detection in public spending with ML and LLMs, with CEOS/UFSC and the Santa Catarina State Prosecution Office (MPSC). Advisor: Prof. Dr. Márcio Castro; co-advisor: Prof. Dr. Jônata Tyska.
 
-- Published an unsupervised consensus ensemble (Isolation Forest, KNN, LOF, GMM, OCSVM) for parliamentary expenses.
+- Published an unsupervised consensus ensemble (Isolation Forest, KNN, LOF, GMM, OCSVM) for parliamentary expenses, accepted in the _International Journal of Data Science and Analytics_ (2026).
 - Dissertation: an LLM extraction pipeline plus Positive-Unlabeled learning to rank tenders that resemble confirmed fraud.
 
 ## Education
