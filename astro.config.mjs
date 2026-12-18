@@ -6,6 +6,8 @@ import { defineConfig } from "astro/config";
 export default defineConfig({
   site: "https://joaopaulo.me",
   integrations: [tailwind()],
+  // The PDF is printed from the dev server; keep the dev toolbar out of it.
+  devToolbar: { enabled: !process.env.PDF_VIEW },
   vite: {
     ssr: {
       external: ["svgo"],

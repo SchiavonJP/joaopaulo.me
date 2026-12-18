@@ -24,3 +24,4 @@ pnpm-debug.log*
 # private working notes (drafts, open questions)
 docs/handoff.md
 docs/private/
+public/resume.pdf

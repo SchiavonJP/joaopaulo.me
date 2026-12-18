@@ -1,66 +1,81 @@
 ---
 title: João Paulo Schiavon - Resume
-description: Resume about João Paulo Schiavon, Data Scientist.
+description: Resume of João Paulo Schiavon, Data Science Engineer and Software Engineer.
 layout: ../layouts/Minimalist.astro
 pdfLink: resume.pdf
 ---
 
 # João Paulo Schiavon
 
-**Software Engineer/ Data Scientist**
+**Data Science Engineer | Software Engineer**
 
 Florianópolis, BR | hey@joaopaulo.me | https://joaopaulo.me
 
-A dedicated and curious Software Engineer with a passion for unraveling the intricacies of data to drive impactful solutions with a robust four-year tenure in the Brazilian tech industry. My journey has been steeped in the intricacies of data science projects, encompassing the complete spectrum from data processing and collection to the development of comprehensive data models. Proficient in Python and adept at navigating the AWS environment, my expertise has been honed through hands-on experience and a dedication to technological innovation.
+Data Science Engineer with ~7 years solving problems with data: classifying millions of judicial documents a day, predicting where warehouse stock records will diverge, and, in my M.Sc. research at UFSC, finding signs of fraud in public spending with ML and LLMs. I take a problem from raw, messy data to a model running in production, with the pipelines and monitoring around it.
 
 ## Work Experience
 
-### [Compasso.UOL - Florianópolis/Brazil](https://compass.uol/en/home/)
+### [Mercado Livre - Florianópolis/Brazil](https://www.mercadolivre.com.br/)
 
-#### DATA SCIENTIST | Nov 2023 - Current
+#### DATA SCIENCE ENGINEER | Jul 2024 - Present
 
-- Spearheaded the analysis of customer data, extracting actionable insights that directly influenced strategic business decisions.
-- Employed a clustering model to identify patterns within customer datasets.
-- Leveraged data visualization techniques to present complex information, improving team comprehension and accelerating decision-making processes.
+- Build and maintain the Inventory Record Inaccuracy (IRI) model, which ranks warehouse areas by their chance of a stock divergence so cycle counts go where they matter.
+- Contribute to the Time-to-Pickup recommendation model, which times shipments to cut carrier wait.
+- Run data pipelines and model monitoring across several fulfillment centers.
+
+### [Compass.UOL - Florianópolis/Brazil](https://compass.uol/en/home/)
+
+#### DATA SCIENTIST | Nov 2023 - Jun 2024
+
+- Analyzed customer data and used clustering to find patterns in customer datasets.
+- Used LLMs to generate product descriptions and to classify and recommend products.
+- Built data visualizations that presented the results to the team.
 
 ### [Softplan - Florianópolis/Brazil](https://www.softplan.com.br/)
 
 #### DATA SCIENTIST | Nov 2020 - Nov 2023
 
-- Created a powerful ETL pipeline designed to preprocess raw documents, capable of handling over 1 million documents daily, utilizing AWS Python Lambda function, SQS, and S3
-- Started implementing different approaches to summarize documents using the LLM model, which will help minimize data processing and enhance data quality.
-- Designed a robust pipeline capable of classifying over 1.5 million documents daily using FastAPI(Python), RabbitMQ, and Celery.
-- Develop various NLP models for Brazil's judicial system to perform tasks like document classification, NER, relation extraction, etc. Assisting with complicated and lengthy processes.
-- Created CI/CD pipeline with DVC for versioning dataset and models to streamline training and deployment, improving the efficiency of model development and
-enhancement.
-- Developed an annotation platform based on a fork of Doccano that allowed users to create, share and develop ElasticSearch queries as document classifiers using percolation queries. This platform helped non-technical users to develop more than 150 document classifiers. The project has a frontend in Vue.js, a backend in Django(Python), and a PostgreSQL database.
+- Built a document classification pipeline processing 1.5M+ documents a day (FastAPI, RabbitMQ, Celery).
+- Built an ETL handling 1M+ documents a day on AWS (Lambda, SQS, S3).
+- Trained NLP models for Brazil's judicial system: classification, NER and relation extraction. Tested LLM summarization to cut processing effort.
+- Built an annotation platform, a Doccano fork (Django, Vue.js, PostgreSQL, Elasticsearch percolation), that let non-technical users create 150+ document classifiers.
+- Set up dataset and model versioning with DVC in a CI/CD pipeline.
 
 ### [Finch Soluções - Bauru/Brazil](https://finchsolucoes.com.br/)
 
-#### DATA SCIENTIST | Mar 2020 – Nov 2020
+#### DATA SCIENTIST | Mar 2020 - Nov 2020
 
-- Streamlined document processing and model training by implementing an Airflow pipeline that schedules weekly jobs and updates input data.
-- Develop an integrated NLP model for classifying clusters of complex legacy documents, enabling clients to efficiently organize and observe historical data.
-- Streamlined NER tasks by building a multiprocess jobs Ray (Python), resulting in 25% faster processing time.
+- Built an Airflow pipeline that updates input data and retrains models every week.
+- Trained an NLP model that classifies clusters of legacy documents, so clients could organize their historical data.
+- Parallelized NER jobs with Ray, making processing 25% faster.
 
-### [Nindoo - São Paulo/Brazil]()
+### Nindoo - São Paulo/Brazil
 
-#### PYTHON DEVELOPER | Jun 2019 – Mar 2020
+#### PYTHON DEVELOPER | Jun 2019 - Mar 2020
 
-- Spearheaded the extraction of valuable data from diverse government portals by deploying advanced web crawlers.
-- Leveraged Selenium and Scrapy (Python) to adeptly and efficiently extract data from a range of portals
-- Orchestrated the project using RabbitMQ for streamlined coordination and Celery for the effective distribution of tasks.
+- Built web crawlers for government portals with Selenium and Scrapy, coordinated with RabbitMQ and Celery.
 
-## Languages
+### Earlier
 
-| Language       | Proficiency    |
-| -------------- | -----------    |
-| Portuguese     | Native speaker |
-| English        | Advanced       |
-| Japanese       | Basic          |
+- **EY - São Paulo/Brazil** | Trainee, Customer Advisory (SAP Hybris, Java) | Feb 2019 - Jun 2019
+- **New Way - Bauru/Brazil** | Software Engineer Intern: annotation tool for chatbot dialogue data and ML for chat | Jan 2017 - Feb 2018
+
+## Research
+
+### UFSC, Graduate Program in Computer Science (PPGCC) - Florianópolis/Brazil
+
+#### M.SC. RESEARCHER | 2024 - Present
+
+Fraud detection in public spending with ML and LLMs, with CEOS/UFSC and the Santa Catarina State Prosecution Office (MPSC). Advisors: Prof. Dr. Márcio Castro and Prof. Dr. Jônata Tyska.
+
+- Published an unsupervised consensus ensemble (Isolation Forest, KNN, LOF, GMM, OCSVM) for parliamentary expenses.
+- Dissertation: an LLM extraction pipeline plus Positive-Unlabeled learning to rank tenders that resemble confirmed fraud.
 
 ## Education
 
-### Universidade Estadual Paulista Júlio de Mesquita Filho
+- **M.Sc. Candidate, Computer Science**, UFSC | 2024 - Present
+- **Bachelor, Computer Science**, UNESP | May 2015 - Jun 2019
 
-#### Bachelor, Computer Science | May 2015 - Jun 2019
+## Languages
+
+Portuguese (native) · English (advanced) · Spanish (professional) · Japanese (basic)
