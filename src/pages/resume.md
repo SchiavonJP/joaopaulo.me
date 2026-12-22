@@ -11,7 +11,7 @@ pdfLink: resume.pdf
 
 Florianópolis, BR | hey@joaopaulo.me | https://joaopaulo.me
 
-Data Science Engineer with ~7 years solving problems with data: classifying 1.5M+ judicial documents a day, predicting where warehouse stock records will diverge, and, in my M.Sc. research at UFSC, finding signs of fraud in public spending with ML and LLMs. I take a problem from raw, messy data to a model running in production, with the pipelines and monitoring around it.
+Data Science Engineer with ~7 years turning raw, messy data into models that run in production. At Mercado Livre I work on the models and services that estimate how long a seller takes to hand a package to the carrier, which feeds the delivery date buyers see, and on models that help warehouses choose which stock locations to count. Before that, at Softplan, I built NLP pipelines that classify 1.5M+ judicial documents a day. In my M.Sc. research at UFSC, I use ML and LLMs to find signs of fraud in public spending. My work covers the whole path: data pipelines, modeling, experiments, serving, and the tooling and monitoring around them.
 
 ## Work Experience
 
@@ -19,9 +19,10 @@ Data Science Engineer with ~7 years solving problems with data: classifying 1.5M
 
 #### DATA SCIENCE ENGINEER | Jul 2024 - Present
 
-- Build and maintain the Inventory Record Inaccuracy (IRI) model, which ranks warehouse areas by their chance of a stock divergence so cycle counts go where they matter.
-- Contribute to the Time-to-Pickup recommendation model, which times shipments to cut carrier wait.
-- Run data pipelines and model monitoring across several fulfillment centers.
+- **Seller handling time**, the estimate behind the delivery date buyers see: set up the initial structure of the training pipeline for the team's new model generation, built an offline evaluation bench against the legacy system with walk-forward validation, and analyzed the team's A/B test.
+- Built the first version of the event-driven Go service that delivers these predictions per seller, with staged and shadow releases for new model versions.
+- Extended seller handling time to cross-border sellers: data models, training and prediction pipelines, offline simulations and serving.
+- **Inventory record inaccuracy**, models that choose which warehouse stock locations to count: added retraining with data-drift reports, threshold-calibration simulations and separate models for smaller and larger warehouses, and moved experiment tracking to MLflow.
 
 ### [Compass.UOL - Florianópolis/Brazil](https://compass.uol/en/home/)
 
@@ -57,7 +58,7 @@ Data Science Engineer with ~7 years solving problems with data: classifying 1.5M
 
 ### Earlier
 
-- **EY - São Paulo/Brazil** | Trainee, Customer Advisory (SAP Hybris, Java) | Feb 2019 - Jun 2019
+- **EY - São Paulo/Brazil** | Trainee, Customer Advisory | Feb 2019 - Jun 2019
 - **New Way - Bauru/Brazil** | Software Engineer Intern: annotation tool for chatbot dialogue data and ML for chat | Jan 2017 - Feb 2018
 
 ## Research
@@ -68,14 +69,11 @@ Data Science Engineer with ~7 years solving problems with data: classifying 1.5M
 
 Fraud detection in public spending with ML and LLMs, with CEOS/UFSC and the Santa Catarina State Prosecution Office (MPSC). Advisor: Prof. Dr. Márcio Castro; co-advisor: Prof. Dr. Jônata Tyska.
 
-- Published an unsupervised consensus ensemble (Isolation Forest, KNN, LOF, GMM, OCSVM) for parliamentary expenses, accepted in the _International Journal of Data Science and Analytics_ (2026).
+- Proposed an unsupervised consensus ensemble (Isolation Forest, KNN, LOF, GMM, OCSVM) for parliamentary expenses, published in the [_International Journal of Data Science and Analytics_](https://doi.org/10.1007/s41060-026-01079-9) (2026).
 - Dissertation: an LLM extraction pipeline plus Positive-Unlabeled learning to rank tenders that resemble confirmed fraud.
 
 ## Education
 
 - **M.Sc. Candidate, Computer Science**, UFSC | 2024 - Present
 - **Bachelor, Computer Science**, UNESP | May 2015 - Jun 2019
-
-## Languages
-
-Portuguese (native) · English (advanced) · Spanish (professional) · Japanese (basic)
+- **Languages:** native Portuguese · advanced English · professional Spanish · basic Japanese
