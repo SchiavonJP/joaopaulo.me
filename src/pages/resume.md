@@ -15,7 +15,7 @@ Data Science Engineer with ~7 years turning raw, messy data into models that run
 
 ## Work Experience
 
-### [Mercado Livre - Florianópolis/Brazil](https://www.mercadolivre.com.br/)
+### [Mercado Livre - Florianópolis/BR](https://www.mercadolivre.com.br/)
 
 #### DATA SCIENCE ENGINEER | Jul 2024 - Present
 
@@ -24,7 +24,7 @@ Data Science Engineer with ~7 years turning raw, messy data into models that run
 - Extended seller handling time to cross-border sellers: data models, training and prediction pipelines, offline simulations and serving.
 - **Inventory record inaccuracy**, models that choose which warehouse stock locations to count: added retraining with data-drift reports, threshold-calibration simulations and separate models for smaller and larger warehouses, and moved experiment tracking to MLflow.
 
-### [Compass.UOL - Florianópolis/Brazil](https://compass.uol/en/home/)
+### [Compass.UOL - Florianópolis/BR](https://compass.uol/en/home/)
 
 #### DATA SCIENTIST | Nov 2023 - Jun 2024
 
@@ -32,17 +32,17 @@ Data Science Engineer with ~7 years turning raw, messy data into models that run
 - Used LLMs to generate product descriptions and to classify and recommend products.
 - Built data visualizations that presented the results to the team.
 
-### [Softplan - Florianópolis/Brazil](https://www.softplan.com.br/)
+### [Softplan - Florianópolis/BR](https://www.softplan.com.br/)
 
 #### DATA SCIENTIST | Nov 2020 - Nov 2023
 
 - Built a document classification pipeline processing 1.5M+ documents a day (FastAPI, RabbitMQ, Celery).
 - Built an ETL handling 1M+ documents a day on AWS (Lambda, SQS, S3).
-- Trained NLP models for Brazil's judicial system: classification, NER and relation extraction. Tested LLM summarization to cut processing effort.
+- Trained NLP models for Brasil's judicial system: classification, NER and relation extraction. Tested LLM summarization to cut processing effort.
 - Built an annotation platform, a Doccano fork (Django, Vue.js, PostgreSQL, Elasticsearch percolation), that let non-technical users create 150+ document classifiers.
 - Set up dataset and model versioning with DVC in a CI/CD pipeline.
 
-### [Finch Soluções - Bauru/Brazil](https://finchsolucoes.com.br/)
+### [Finch Soluções - Bauru/BR](https://finchsolucoes.com.br/)
 
 #### DATA SCIENTIST | Mar 2020 - Nov 2020
 
@@ -50,7 +50,7 @@ Data Science Engineer with ~7 years turning raw, messy data into models that run
 - Trained an NLP model that classifies clusters of legacy documents, so clients could organize their historical data.
 - Parallelized NER jobs with Ray, making processing 25% faster.
 
-### Nindoo - São Paulo/Brazil
+### Nindoo - São Paulo/BR
 
 #### SOFTWARE ENGINEER / PYTHON DEVELOPER | Jun 2019 - Mar 2020
 
@@ -58,12 +58,12 @@ Data Science Engineer with ~7 years turning raw, messy data into models that run
 
 ### Earlier
 
-- **EY - São Paulo/Brazil** | Trainee, Customer Advisory | Feb 2019 - Jun 2019
-- **New Way - Bauru/Brazil** | Software Engineer Intern: annotation tool for chatbot dialogue data and ML for chat | Jan 2017 - Feb 2018
+- **EY - São Paulo/BR** | Trainee, Customer Advisory | Feb 2019 - Jun 2019
+- **New Way - Bauru/BR** | Software Engineer Intern: annotation tool for chatbot dialogue data and ML for chat | Jan 2017 - Feb 2018
 
 ## Research
 
-### UFSC - Florianópolis/Brazil
+### UFSC - Florianópolis/BR
 
 #### M.SC. RESEARCHER, COMPUTER SCIENCE (PPGCC) | 2024 - Present
 
