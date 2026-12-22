@@ -10,7 +10,7 @@ const main = async () => {
 
   await page.pdf({
     path: "public/resume.pdf",
-    margin: { top: "40px", bottom: "40px" },
+    margin: { top: "24px", bottom: "24px" },
     printBackground: true,
   });
 

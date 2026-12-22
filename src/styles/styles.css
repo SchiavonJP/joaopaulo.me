@@ -24,8 +24,8 @@ article.minimalist {
 
 /* Tighter spacing for the PDF only (PDF_VIEW), so the resume fits on 2 pages. */
 article.minimalist.pdf {
-  @apply pt-16 sm:px-16 sm:pb-0 sm:pt-16 prose-p:text-[13px] prose-li:text-[13px] prose-h2:mt-4 prose-h3:mb-1 prose-h3:mt-3 prose-h3:text-base
-    prose-h4:mb-1 prose-h4:mt-1 prose-p:my-1 prose-ul:my-1 prose-li:my-0 prose-li:leading-5;
+  @apply pt-10 sm:px-16 sm:pb-0 sm:pt-10 prose-p:text-[13px] prose-li:text-[13px] prose-h2:mt-3 prose-h3:mb-1 prose-h3:mt-2 prose-h3:text-base
+    prose-h4:mb-1 prose-h4:mt-1 prose-p:my-1 prose-ul:my-1 prose-li:my-0 prose-li:leading-5 prose-p:leading-5;
 }
 
 article.minimalist.pdf .initials-badge {
